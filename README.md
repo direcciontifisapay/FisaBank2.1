@@ -1,4 +1,4 @@
-# FisaBank API v1 — Entorno de Laboratorio
+# FisaBank API v2.1 — Entorno de Laboratorio
 
 > ⚠️ **API deliberadamente vulnerable. NO usar en producción. NO usar datos reales.**
 
